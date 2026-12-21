@@ -952,7 +952,7 @@ textarea:disabled {
   pointer-events: none;
 }
 
-.search-input {
+input[type='search'].search-input {
   padding-left: 38px;
   padding-right: 64px;
 }

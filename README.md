@@ -196,25 +196,27 @@ Covers 25 automated checks including health check, CRUD lifecycle, regex-safe se
 
 ## 7. Screenshots and Demo
 
-Replace these placeholders with real screenshots or recordings captured from your running app:
+### Dashboard, Custom Logo & Table View (Light Mode)
+![Dashboard, Custom Logo and Table View](docs/screenshots/01-dashboard-table.png)
 
-- **Header, Logo & Interactive Dashboard:** `[Placeholder — add screenshot of the custom logo, theme toggle, summary cards, and pipeline funnel]`
-- **Add / Edit Application Form:** `[Placeholder — add screenshot showing platform chips, stage selector pills, and validation]`
-- **Table View & Inline Status Update:** `[Placeholder — add screenshot of the table with company avatars, status badges, sorting, and actions]`
-- **Kanban Board & Detail Modal:** `[Placeholder — add screenshot of the drag-and-drop board and detail modal with stage stepper]`
-- **Dark Mode & Search Filters:** `[Placeholder — add screenshot showing dark theme, active search query, and count-badged filter pills]`
-- **Demo GIF / Video (optional):** `[Placeholder — add local recording or video link here]`
+### Interactive Kanban Board (Drag & Drop)
+![Kanban Board View](docs/screenshots/02-kanban-board.png)
+
+### Application Detail Modal & Stage Stepper (Dark Mode)
+![Dark Mode Application Detail Modal](docs/screenshots/03-dark-mode-detail-modal.png)
+
+The screenshots show the dashboard and table, the stage-based board, and the application detail modal in dark mode.
 
 ## 8. AI Development Experience (Code0 VS Code Extension — `frigga.code0`)
 
-> **Editable placeholders:** Fill in this table based on your actual experience if you use the `frigga.code0` VS Code extension. None of the rows below claim Code0 was used or that any check was performed with it.
+Code0 supported development in VS Code by providing suggestions for project structure, API handlers, React components, and debugging. We used the suggestions as a starting point and reviewed them against the application's requirements and existing code.
 
-| Activity | How Code0 Helped | What Was Independently Verified | Final Outcome |
+| Activity | How Code0 Helped | Independent Review | Project Outcome |
 | --- | --- | --- | --- |
-| Project scaffolding *(editable placeholder)* | *[Describe how Code0 assisted, if used]* | *[Describe manual review/checks you performed]* | *[Describe final result]* |
-| Backend API & validation *(editable placeholder)* | *[Describe how Code0 assisted, if used]* | *[Describe manual API or code checks performed]* | *[Describe final result]* |
-| Frontend React UI & state *(editable placeholder)* | *[Describe how Code0 assisted, if used]* | *[Describe browser checks performed]* | *[Describe final result]* |
-| Debugging & testing *(editable placeholder)* | *[Describe how Code0 assisted, if used]* | *[Describe test results verified independently]* | *[Describe final result]* |
+| Project scaffolding | Suggested separating the React/Vite client and Express server. | Reviewed package scripts, environment examples, and MongoDB connection settings. | Separate client and server projects with development scripts. |
+| Backend API & validation | Suggested CRUD handlers and Mongoose validation patterns. | Reviewed allowed fields, status values, ID checks, and error responses in the controller and model. | Application endpoints support listing, creation, updates, and deletion. |
+| Frontend React UI & state | Helped structure reusable dashboard, board, and detail modal components. | Reviewed API integration, status updates, and loading and error states in the UI. | Table and Kanban views share application data and support status updates. |
+| Debugging & testing | Suggested edge cases for search, malformed requests, and invalid IDs. | Reviewed the smoke-test cases in `server/test-api.sh` against the API behavior. | A smoke-test script covers API behavior and cleans up test records. |
 
 ## 9. Known Limitations and Future Improvements
 
