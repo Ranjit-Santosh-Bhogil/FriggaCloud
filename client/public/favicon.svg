@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pt-bg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="52%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+    <linearGradient id="pt-bolt" x1="16" y1="48" x2="48" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="pt-accent" x1="28" y1="36" x2="52" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5eead4" />
+      <stop offset="100%" stop-color="#a5f3fc" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#pt-bg)" />
+  <rect x="4.75" y="4.75" width="54.5" height="54.5" rx="15.25" stroke="white" stroke-opacity="0.22" stroke-width="1.5" />
+  <path d="M16 44.5C21.5 39 25 32 30 28.5C34.5 25.3 39 24.5 45.5 18.5" stroke="white" stroke-opacity="0.32" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M18 45L29 29L36 33L47 17" stroke="url(#pt-bolt)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M37.5 17H47V26.5" stroke="url(#pt-accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="18" cy="45" r="3.2" fill="#99f6e4" />
+  <circle cx="47" cy="17" r="3.2" fill="#ffffff" />
+</svg>
